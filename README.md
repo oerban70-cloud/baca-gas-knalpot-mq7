@@ -7,6 +7,7 @@ tampil di layar OLED. Lewat ambang peringatan, LED merah menyala
 dan buzzer berbunyi putus-putus.
 
 Video YouTube (Short): https://youtube.com/shorts/KgWnIB42UCQ
+Video tutorial lengkap: https://www.youtube.com/watch?v=MOnP-qQ24RI
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Penting: ini BUKAN alat uji emisi resmi
