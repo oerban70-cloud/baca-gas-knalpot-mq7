@@ -1,7 +1,7 @@
 /*
  * Baca Gas Knalpot MQ-7 - ESP32 + MQ-7 + OLED SSD1306
  *
- * Video YouTube (Short): link menyusul setelah upload
+ * Video YouTube (Short): https://youtube.com/shorts/KgWnIB42UCQ
  * Channel: Sagalana - https://www.youtube.com/@sagalana8347
  *
  * PENTING - KEJUJURAN ALAT:
